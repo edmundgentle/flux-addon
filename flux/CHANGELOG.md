@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.34
+
+- Search looks inside PDF, Word, Excel, PowerPoint and other documents, and shows the part that
+  matches. Scanned PDFs are read too, in the background. Documents you already have are read once
+  after this update, which can keep a small machine busy for a while.
+- Ready for the new Files app: moving and renaming, a trash that keeps things for 30 days, and files
+  too large to send in one go.
+- Photos can be found by the town they were taken in, as well as the neighbourhood.
+
 ## 1.0.33
 
 - iPhone photos (HEIC) get small versions too, so grids with them load faster.

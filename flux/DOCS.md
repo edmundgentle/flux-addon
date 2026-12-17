@@ -37,3 +37,6 @@ Home Assistant treats it as a different add-on, so nothing is carried over by it
 Objects and faces in photos are recognised on your own machine with YOLOv8 models by Ultralytics
 (AGPL-3.0) and a FaceNet model. Recordings are transcribed with OpenAI's Whisper (Apache-2.0), which
 is downloaded the first time it is needed.
+
+PDFs are read with Poppler (GPL-2.0 or later), and scanned pages with Tesseract (Apache-2.0), both as
+packaged by Debian.
