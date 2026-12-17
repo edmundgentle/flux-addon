@@ -1,5 +1,5 @@
 name: Flux
-version: "1.0.34"
+version: "2026.12.1"
 slug: flux
 description: Flux manages your digital life - all stored locally.
 arch:
@@ -11,7 +11,7 @@ ingress: true
 ingress_port: 3589
 panel_icon: mdi:nas
 hassio_api: true
-# To ask which users are administrators: only they may use the dashboard.
+# To ask which users are administrators, as only they may use the dashboard, and for the Home app.
 homeassistant_api: true
 ports:
   3589/tcp: 3589
@@ -24,9 +24,11 @@ options:
   scan_dirs:
     - /share
     - /media
+  house: devices
 schema:
   data_dir: str
   scan_dirs:
     - str
+  house: list(off|lights|devices|everything)
 image: ghcr.io/edmundgentle/flux-addon
 url: https://github.com/edmundgentle/flux-addon

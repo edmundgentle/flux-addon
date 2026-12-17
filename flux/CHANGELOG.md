@@ -1,5 +1,27 @@
 # Changelog
 
+## 2026.12.1
+
+- Versions now go by year, month and release in that month. This one follows 1.0.34.
+- Ready for the new Home app: the lights, heating, locks, blinds and scenes of Home Assistant, at home
+  and away. Everybody you have invited can see and use them. Unlocking, and opening garages and gates,
+  is left out unless you set the new `house` option to `everything`; `lights` allows only lights, and
+  `off` turns all of it off.
+- Choose on the dashboard what each person can do with the house, such as only the lights for a child.
+- The Home app can pin favourites, change the colour and warmth of lights, and send notifications when
+  the garage is left open, a door is left unlocked or the washing is done.
+- Back up people's files from the dashboard, restore them, or take them to another Home Assistant.
+- Invite people by a username instead of an email address. Nothing changes for anyone who has one.
+- The Files app can make a Household folder, which everybody at home can see and change.
+- The Files app can make links that let somebody without an account download a file. They last up to 90
+  days, can have a password, and can be switched off at any time.
+- Flux notices renewal, expiry and payment dates in documents, for the Files app to offer to put in the
+  calendar. Nothing is added without asking.
+- The Flux app can show photos taken on this day in earlier years.
+- New people no longer get an empty Documents folder, as files go in Files.
+- Photos taken at a landmark, such as a castle, museum, bridge or famous statue, are named after it and
+  can be found by it. Photos you already have are looked up again once after this update.
+
 ## 1.0.34
 
 - Search looks inside PDF, Word, Excel, PowerPoint and other documents, and shows the part that
