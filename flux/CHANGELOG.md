@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.33
+
+- iPhone photos (HEIC) get small versions too, so grids with them load faster.
+- If the connection to the Flux relay stalls while it is being made, Flux now gives up and tries
+  again instead of staying offline.
+
 ## 1.0.32
 
 - Inviting someone now gives you a code to pass on to them. Invitations from before have to be sent
