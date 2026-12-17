@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026.12.2
+
+- Ready for the new version of Photos, which can keep folders on a phone or computer in sync. Photos and
+  videos keep the date and place that the phone knows, even if the file doesn't say.
+- New MP4 and MOV videos are found by when and where they were filmed, like photos.
+- The Notes app can name the place where a note was written. Your own Home Assistant looks it up, so no
+  other service is told where you are.
+
 ## 2026.12.1
 
 - Versions now go by year, month and release in that month. This one follows 1.0.34.
