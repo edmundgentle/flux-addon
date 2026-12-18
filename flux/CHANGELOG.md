@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.12.8
+
+- Choose who can add devices from the Home app. Open Flux from its page in Home Assistant, and
+  under Home app, tick "Can add devices" for them. Nobody can until you do.
+- What each person can use in the Home app is chosen there too, rather than in the list of users.
+
 ## 2026.12.7
 
 - Add Matter devices from the Home app, without going into Home Assistant: open the menu and tap
