@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026.12.6
+
+- Videos show a picture from near their start, rather than just "MP4". Your Home Assistant makes it,
+  and the video stays where it is.
+- In the Home app, a room's scenes are named without the room, so "Dining Bright" in the dining
+  room is just "Bright".
+
 ## 2026.12.5
 
 - Photos are given tags for what they show, such as a beach, a sunset, a birthday, skiing or a roast
