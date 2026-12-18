@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026.12.5
+
+- Photos are given tags for what they show, such as a beach, a sunset, a birthday, skiing or a roast
+  dinner, rather than only the everyday things in them. The model that does this runs on your own
+  Home Assistant: it is downloaded (210 MB) when the first photo is added, and no photo leaves it.
+- Search for photos by describing them, such as "dogs playing on the beach" or "kids on a bike",
+  even if nothing in their names or tags says so.
+- The photos you already have are looked at again in the background, newest first. On a small
+  computer such as a Raspberry Pi this can take a day or more for a large library.
+- The everyday things in photos are recognised more often, and mistaken less.
+- A dark photo is no longer tagged as taken at night just for being dark.
+
 ## 2026.12.4
 
 - Ready for the new version of the Home app. Each person can rename, hide and put devices in order for
