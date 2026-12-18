@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026.12.4
+
+- Ready for the new version of the Home app. Each person can rename, hide and put devices in order for
+  themselves, without changing them for anybody else.
+- The Home app can show what something has been doing lately, such as each phase of the washing.
+- A washing machine or dryer is one thing in the Home app, with its phase, the time it has left, its
+  programs, and its buttons such as Start and Pause, rather than a tile for each part. Buttons on
+  anything else, such as a gate, are still left out.
+- Groups of lights say which lights are in them, so that the Home app can switch a room's lights
+  together without showing the group as well.
+
 ## 2026.12.3
 
 - Searching for "dogs" finds photos of a dog, and the other way round. Other singulars and plurals, such
