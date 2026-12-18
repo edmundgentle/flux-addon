@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026.12.7
+
+- Add Matter devices from the Home app, without going into Home Assistant: open the menu and tap
+  Add a device, then scan the code on it. Only administrators of Flux can.
+- On Android, your phone sets the device up on your Wi-Fi itself. On an iPhone, Home Assistant
+  does, which for a new device needs Bluetooth on the computer it runs on. Devices already set up
+  in another app can be shared to Flux from that app with a new code.
+- Home Assistant's Matter integration needs to be added first. If it isn't, the app says how.
+
 ## 2026.12.6
 
 - Videos show a picture from near their start, rather than just "MP4". Your Home Assistant makes it,
