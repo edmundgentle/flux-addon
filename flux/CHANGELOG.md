@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.3
+
+- Searching for "dogs" finds photos of a dog, and the other way round. Other singulars and plurals, such
+  as "beach" and "beaches" or "person" and "people", find each other too.
+
 ## 2026.12.2
 
 - Ready for the new version of Photos, which can keep folders on a phone or computer in sync. Photos and
