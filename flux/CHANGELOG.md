@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026.12.9
+
+- Flux's page in Home Assistant is now in tabs: Users, Permissions, Backup and Settings.
+- How much space each person uses goes from most to least, with each app's folder in that app's
+  colour.
+- Browsing people's files from the page is gone. It was only there for finding faults.
+
 ## 2026.12.8
 
 - Choose who can add devices from the Home app. Open Flux from its page in Home Assistant, and
