@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026.12.10
+
+- A washing machine, dryer or dishwasher that has finished still says so for up to six hours, even
+  once it turns itself off or goes offline. It used to go back to Off a few minutes after finishing.
+- Searching photos for somebody's name finds the photos they are in, rather than photos of people
+  who look like them, such as their family. They need to be named in Photos, under People.
+
 ## 2026.12.9
 
 - Flux's page in Home Assistant is now in tabs: Users, Permissions, Backup and Settings.
