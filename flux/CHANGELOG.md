@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026.12.11
+
+- Bring your things in from Google. Someone new to Flux is offered it when they first sign in to
+  any of the apps, and anyone can find it later under Account, "Bring things from Google". The app
+  explains how to ask Google Takeout for a copy, then sends the zips to Home Assistant, which files
+  Google Photos (with albums, favourites, dates and places), Contacts, Calendar, Keep and Drive
+  where each Flux app keeps them. What is already in Flux is left alone, and the zips are deleted
+  once they have been brought in. Big exports are quickest from the Flux app on a computer at home.
+- Cloud backup, for people on the Flux plan that includes it. Each person turns it on, with a
+  password of their own, on fluxapps.io or in the apps; their files are locked with it before they
+  leave Home Assistant. The Backup tab shows who is backed up and when it last ran.
+- Faces are found and grouped more carefully: small, blurry faces and people in the background are
+  no longer suggested, and faces are found all through a video rather than only at its start.
+  Faces grouped before are tidied up by the same rules, keeping every name.
+
 ## 2026.12.10
 
 - A washing machine, dryer or dishwasher that has finished still says so for up to six hours, even
