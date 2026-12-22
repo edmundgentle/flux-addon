@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026.12.12
+
+- The weather, for the new Weather app and for searches in Flux: now, the hours ahead and the next
+  days, at home and at places each person keeps. Forecasts come from MET Norway.
+- Choose who can invite people to the home from the Flux apps, on the Permissions tab. They then
+  find "Invite someone to this home" under Account in any app. An invite to an email address is
+  emailed with a link; for a username, the app shows a code to pass on.
+- Choose where Flux keeps its files, and where backups go, by picking a folder rather than typing
+  one. USB drives and network storage that Home Assistant has added under Media or Share are listed
+  by name, with how much space each has free. The Users tab says which disk Flux's files are on.
+- Sizes on Flux's page are counted in thousands, as disks are sold, so a 2 TB drive shows as 2 TB.
+- Bringing notes in from Google Keep no longer sometimes attaches the note's own file in place of its
+  picture.
+
 ## 2026.12.11
 
 - Bring your things in from Google. Someone new to Flux is offered it when they first sign in to
