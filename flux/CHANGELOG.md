@@ -1,5 +1,31 @@
 # Changelog
 
+## 2026.12.14
+
+- Send a link to a photo album, from the Photos app, to somebody without an account. They see your own
+  photos in it, but not where they were taken, which camera took them or the names of who is in them. You
+  choose how long the link lasts, can give it a password, and can switch it off at any time.
+- An automation in the Home app can tell whoever is home, rather than only you. An administrator first
+  says who is who on the dashboard, under Users. Nobody is shown who is at home, and everyone can turn
+  these messages off.
+- Make scenes in the Home app, from how things are now or as you choose, and change or delete them there.
+  They are Home Assistant's own scenes, and never have a lock, a door or an alarm in them.
+- The alert that it is about to rain says which windows and doors are open.
+- Have the house do something before an event in your calendar, such as warming the study before a class.
+- Reminders, automations and what a device has been doing work in the Home app when you are away from
+  home as well.
+- PDFs have a small picture of their first page in the Files app.
+- The Files app suggests a name, and a folder, for scans and other PDFs whose names say nothing. It is
+  worked out on your Home Assistant from the words in them, and nothing is renamed until you say so.
+- The Files app has a binder for the manuals, warranties, receipts and policies of your home. What is in
+  it about a device is on that device's page in the Home app too.
+- A person, event, note, photo or file in the Flux app says what else has to do with it, and why: people
+  named in it, notes about them, or photos from the same day and place. So do the
+  apps that they are kept in.
+- In the Flux app, tick things off a list from its card, put the cards in your own order under What to
+  show here, and call, message or email somebody from their page.
+- Select several notes, people, logins or events to do something with all of them at once.
+
 ## 2026.12.13
 
 - Share a photo album with everyone at home, from the Photos app. Others can add photos of their own,
