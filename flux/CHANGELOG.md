@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026.12.13
+
+- Share a photo album with everyone at home, from the Photos app. Others can add photos of their own,
+  and nobody can show a photo that isn't theirs. Taking a photo out, or no longer sharing the album,
+  ends it at once.
+- Ask for files, from the Files app: a link with which somebody without an account can put files in
+  one folder of yours. They can't see what is in it, or change or replace anything. You choose how long
+  the link lasts and how much it takes, and can give it a password.
+- Earlier versions of notes and files are kept for 30 days, and can be looked at and put back.
+- Automations in the Home app: something to do at a time, at sunrise or sunset, or when a device does
+  something. They never unlock or open anything.
+- More of the house in the Home app: what sensors say, televisions and speakers, and what a device has
+  been doing. It can warn you of rain and frost.
+- Alerts come in the language of the Home app on each phone: English, French, German or Spanish.
+- Faces in photos are recognised by the photos of the household's contacts too.
+
 ## 2026.12.12
 
 - The weather, for the new Weather app and for searches in Flux: now, the hours ahead and the next
