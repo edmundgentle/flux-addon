@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026.12.15
+
+- The Photos app has a map of where your photos were taken. Tap a pile of them to see them.
+- The Passwords app can show the icons of websites instead of letters. Your Home Assistant gets them from
+  the websites, only for apps at home and only once you switch it on.
+- The Passwords app can look for leaked passwords every week, and at each new one, and remembers what it
+  found after locking. It is off until you switch it on.
+
 ## 2026.12.14
 
 - Send a link to a photo album, from the Photos app, to somebody without an account. They see your own
