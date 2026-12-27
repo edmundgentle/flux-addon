@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 2026.12.16
 
 - The Weather app and the Flux app show the weather where you are, if you let them know. Your Home Assistant is
   told roughly where that is, to look up the forecast, and doesn't keep it.
