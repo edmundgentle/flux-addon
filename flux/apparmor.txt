@@ -1,0 +1,100 @@
+#include <tunables/global>
+
+# What Flux may do. It opens files that anybody could have sent, so that a file which takes over one of the
+# programs that read them can neither reach the network nor Home Assistant's own files.
+# Home Assistant puts the add-on's full name in place of the one here. Test with tests/image.sh.
+profile flux flags=(attach_disconnected,mediate_deleted) {
+  #include <abstractions/base>
+
+  network,
+  unix,
+  signal,
+  # Files that other add-ons put there belong to other users.
+  capability chown,
+  capability dac_override,
+  capability dac_read_search,
+  capability fowner,
+  capability kill,
+
+  /sbin/docker-init rix,
+  /usr/sbin/docker-init rix,
+  # The copies of it that read photos and documents are the program itself.
+  /app/server rix,
+  /usr/bin/df rix,
+
+  / r,
+  /app/** r,
+  /etc/** r,
+  /usr/** r,
+  /usr/lib/** mr,
+  /run/** r,
+  /dev/** r,
+  /proc/ r,
+  /proc/** r,
+  /sys/** r,
+
+  /tmp/ r,
+  /tmp/** rwk,
+  /data/ r,
+  /data/** rwk,
+  /config/ r,
+  /config/** rwkl,
+  /share/ r,
+  /share/** rwkl,
+  /media/ r,
+  /media/** rwkl,
+
+  # Flux's folder can be in /config, but the rest of it isn't Flux's business.
+  deny /config/.storage/** rwkl,
+  deny /config/.cloud/** rwkl,
+  deny /config/.ssh/** rwkl,
+  deny /config/secrets.yaml rwkl,
+  deny /config/home-assistant* rwkl,
+  deny /config/*.yaml wl,
+  deny /config/custom_components/** wl,
+  deny /config/python_scripts/** wl,
+  deny /config/packages/** wl,
+  deny /config/www/** wl,
+
+  /usr/bin/nice cx -> programs,
+  /usr/bin/prlimit cx -> programs,
+
+  # Those that others wrote, which read photos, videos and PDFs.
+  profile programs flags=(attach_disconnected,mediate_deleted) {
+    #include <abstractions/base>
+
+    signal (receive),
+    capability dac_override,
+    capability dac_read_search,
+
+    /usr/bin/nice rix,
+    /usr/bin/prlimit rix,
+    /usr/bin/ffmpeg rix,
+    /usr/bin/heif-dec rix,
+    /usr/bin/heif-convert rix,
+    /usr/bin/pdfinfo rix,
+    /usr/bin/pdftoppm rix,
+    /usr/bin/pdftotext rix,
+    /usr/bin/tesseract rix,
+
+    /etc/** r,
+    /usr/** r,
+    /usr/lib/** mr,
+    /proc/** r,
+    /sys/** r,
+    /var/cache/fontconfig/** r,
+
+    /tmp/ r,
+    /tmp/** rw,
+    # But not what is directly in /data, such as the key to the relay.
+    /data/*/** r,
+    /config/** r,
+    /share/** r,
+    /media/** r,
+    deny /config/.storage/** rwkl,
+    deny /config/.cloud/** rwkl,
+    deny /config/.ssh/** rwkl,
+    deny /config/secrets.yaml rwkl,
+    deny /config/home-assistant* rwkl,
+  }
+}

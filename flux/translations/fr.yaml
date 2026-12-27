@@ -1,0 +1,12 @@
+configuration:
+  data_dir:
+    name: "Dossier de stockage"
+    description: "Là où Flux garde les fichiers de tout le monde. Pour déplacer des fichiers qui y sont déjà, utilisez plutôt Storage location sur la page de Flux. Une nouvelle maison les a dans /share/flux."
+  scan_dirs:
+    name: "Autres dossiers à parcourir"
+    description: "Dossiers où chercher des photos et des documents. Un fichier est trouvé si un dossier de son chemin est l'adresse e-mail d'une personne qui s'est connectée, ou son nom d'utilisateur juste dans un dossier appelé users, comme /share/users/alex/Photos."
+  house:
+    name: "App Flux Home"
+    description: "Ce que l'on peut faire avec l'app Flux Home : off (rien), lights (les lumières seulement), devices (tout sauf déverrouiller et ouvrir) ou everything (tout). Vous pouvez choisir autre chose pour une personne sur la page de Flux."
+network:
+  3589/tcp: "Pour les applications Flux, à la maison"

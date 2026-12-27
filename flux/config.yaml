@@ -13,6 +13,17 @@ panel_icon: mdi:nas
 hassio_api: true
 # To ask which users are administrators, as only they may use the dashboard, and for the Home app.
 homeassistant_api: true
+# Restarts Flux if it stops answering, for those who turn on "Watchdog" on the add-on's page.
+watchdog: http://[HOST]:[PORT:3589]/health/search
+# What Flux downloads or makes again by itself, in /data. Everything else there is needed. Matched against
+# the end of the whole path, so "data" is there to leave alone people's folders with these names.
+backup_exclude:
+  - data/*/picture-model
+  - data/*/speech-model
+  - data/*/reverse-geocode
+  - data/*/thumbnails
+  - data/*/site-icons
+  - data/*/dav
 ports:
   3589/tcp: 3589
 map:
@@ -20,7 +31,7 @@ map:
   - share:rw
   - media:rw
 options:
-  data_dir: /config/search_vision
+  data_dir: /share/flux
   scan_dirs:
     - /share
     - /media

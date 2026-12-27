@@ -1,5 +1,51 @@
 # Changelog
 
+## Unreleased
+
+- The Weather app and the Flux app show the weather where you are, if you let them know. Your Home Assistant is
+  told roughly where that is, to look up the forecast, and doesn't keep it.
+- Flux can make backups automatically, each night or week, and keep as many as you say. Home Assistant
+  tells you if one fails. A backup can have a password, which encrypts the files in it.
+- Every new backup is read back before it is kept, and before older ones are deleted. You can check any
+  backup again from the dashboard.
+- The dashboard has a Health page: how full the disks are, what is still to be looked at, which files
+  couldn't be read, and whether the last backup worked.
+- HEIC photos, as iPhones take, are recognised like any others: what they show, and who is in them. Those
+  you already have are looked at in the background, which can take a while.
+- The Photos app finds photos you have twice, and you choose which to keep. Nothing is deleted by itself.
+- Scans in French, German and Spanish are read properly, and are given names in their own language. Those
+  you already have are read again once.
+- Changes that others make in network folders are found each night.
+- Home Assistant has entities for the space left, the last backup, the relay and the files still waiting.
+  With the MQTT integration they are a device, which you can rename and put in an area.
+- Home Assistant also tells you when a disk is nearly full, or the disk with the files is missing.
+- The Files app suggests reminders from documents in French, German and Spanish too.
+- The Files app shows what your bills come to, by who sends them, and which have gone up. Your Home Assistant
+  reads them itself, from documents in English, French, German and Spanish.
+- The options have names and explanations, in English, French, German and Spanish.
+- New homes keep files in /share/flux, so that they don't make every backup of Home Assistant's settings
+  larger. Homes that are there already stay as they are.
+- Flux runs in an AppArmor profile of its own, which keeps it away from Home Assistant's own files.
+- Your calendar and contacts can be added to an iPhone's, a Mac's, an Android phone's or Thunderbird's own
+  apps, and changed there too. Flux's apps have "Use in other apps" on your account page for it. Each
+  device gets a password of its own, which opens nothing else, and which you can stop at any time.
+- Automations in the Home app can have conditions, such as only after dark or only if somebody is at home. They and
+  reminders can go by you getting home or leaving, once you are linked to a person on the dashboard.
+- The Home app shows cameras, to the people you allow under **Home app** on the dashboard. That is nobody until
+  you do. It can say when somebody rings the doorbell.
+- The Home app chooses music, shows energy by day, week and month with its cost, says what the last wash used, and
+  knows humidifiers, water heaters, mowers, sirens and alarms. It can set an alarm that needs no code, and
+  never turns one off.
+- Turn on Watchdog on the add-on's page to have Flux restarted if it stops answering.
+- Home Assistant's backups no longer include what Flux can download or make again, so they are smaller.
+- Your phone can tell you when somebody else changes a shared note or list, or adds, moves or cancels a shared
+  event. Turn it on in the app, under your account. It never says which one, as it goes through Apple or Google.
+- The Weather app shows official warnings of severe weather, in most of Europe, Israel and the United States, and
+  can send you a notification of one at home. The Flux app shows the dangerous ones. Your Home Assistant fetches those
+  of the whole country, so nobody is told where you live.
+- The Weather app says how much warmer or colder it is than yesterday, and how warm your rooms may get tomorrow, once it
+  has seen two weeks of them. In some countries it has the quality of the air, pollen, and rain in the next hour.
+
 ## 2026.12.15
 
 - The Photos app has a map of where your photos were taken. Tap a pile of them to see them.
