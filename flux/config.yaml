@@ -1,5 +1,5 @@
 name: Flux
-version: "2026.12.16"
+version: "2027.1.1"
 slug: flux
 description: Flux manages your digital life - all stored locally.
 arch:
@@ -9,7 +9,8 @@ startup: services
 boot: auto
 ingress: true
 ingress_port: 3589
-panel_icon: mdi:nas
+# The closest to the logo's three streams. Home Assistant only takes the name of an icon it has, not a picture.
+panel_icon: mdi:waves
 hassio_api: true
 # To ask which users are administrators, as only they may use the dashboard, and for the Home app.
 homeassistant_api: true

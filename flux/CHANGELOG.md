@@ -1,5 +1,21 @@
 # Changelog
 
+## 2027.1.1
+
+- Ready for the new News app: it fetches the websites that you follow, puts the same story from several of them
+  together, and chooses up to 15 for now. It has a list of local and national websites to start with. Nothing is
+  fetched until somebody follows one, and there is no account or service in between.
+- The Flux app shows the first of today's stories, and its search looks through the headlines.
+- Search for people together with something else, such as "Barney and Ann at the beach".
+- Words in photos can be searched for, such as those on a receipt, a sign or a router's label. Photos that look as if
+  they have writing in them are read on your Home Assistant in the background, which can take a while.
+- Find photos that look like one you have, from the Flux app.
+- A search for the name of somebody who isn't in your photos no longer finds photos of other people.
+- A search says which page of a PDF the words are on. PDFs you already have are read once more for this.
+- The Home app understands more washing machines, dryers and dishwashers, such as those of Bosch, Siemens and Neff, and
+  no longer takes their doors for ways into your home.
+- Flux has a new icon in the sidebar of Home Assistant.
+
 ## 2026.12.16
 
 - The Weather app and the Flux app show the weather where you are, if you let them know. Your Home Assistant is
